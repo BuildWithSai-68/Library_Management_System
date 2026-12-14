@@ -1,1 +1,1 @@
-# Library_Management_System
+ Developed a Django-based Library Management System
